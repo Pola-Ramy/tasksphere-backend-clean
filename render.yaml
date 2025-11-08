@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: tasksphere-backend
+    env: node
+    region: frankfurt
+    plan: free
+    buildCommand: npm install
+    startCommand: npm run start
+    envVars:
+      - key: MONGO_URI
+        value: mongodb+srv://polaramy2004_db_user:<password>@cluster0.nym9nkx.mongodb.net/?appName=Cluster0
+      - key: JWT_SECRET
+        value: mySuperSecretKey123

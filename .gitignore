@@ -1,0 +1,54 @@
+# Node dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Logs
+logs/
+*.log
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# Reports and generated data
+reports/
+coverage/
+data/
+tmp/
+dist/
+build/
+
+# IDE / Editors
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Output folders
+out/
+public/uploads/
+uploads/
+
+# Optional: documentation or auto-generated files
+docs/
+
+# Prevent accidental secrets
+*.pem
+*.key
+*.crt
